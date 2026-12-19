@@ -6,6 +6,8 @@
 
 - [🗄️ SQL-запити ](./sql/)
 
+- - [📗 Google Sheets — базовий рівень](https://docs.google.com/spreadsheets/d/1tJNQyYJ-1bEggUkdNQ6COAWLyUvAL_-0M6oXaukwoDQ/edit?usp=sharing)
+
 ---
 
 ## Опис проєкту
