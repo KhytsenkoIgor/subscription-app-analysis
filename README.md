@@ -10,6 +10,8 @@
 
 -  [📗 Google Sheets - Intermediate](https://docs.google.com/spreadsheets/d/1EMGMus2uG4USPRKWlOdj1Z2AQ5vZCksoXge_oJTFhIE/edit?usp=sharing)
 
+-  [📗 Google Sheets — Advanced](https://drive.google.com/drive/folders/1aLCTCrRb9XAkmfczFmPcIdjsFLTJ4SMH?usp=sharing)
+
 ---
 
 ## Опис проєкту
