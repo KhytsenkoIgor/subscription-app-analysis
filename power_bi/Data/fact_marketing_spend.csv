@@ -1,0 +1,408 @@
+"id";"month";"country";"channel";"spend_usd"
+413;"2024-02";Global;SMM + Content;4718
+414;"2024-02";US;Facebook Ads;436
+415;"2024-02";US;Google Ads;753
+416;"2024-02";US;TikTok Ads;238
+417;"2024-02";US;Apple Search Ads;456
+418;"2024-03";Global;SMM + Content;4649
+419;"2024-03";US;Facebook Ads;371
+420;"2024-03";US;Google Ads;640
+421;"2024-03";US;TikTok Ads;202
+422;"2024-03";US;Apple Search Ads;387
+423;"2024-04";Global;SMM + Content;4984
+424;"2024-04";US;Facebook Ads;366
+425;"2024-04";US;Google Ads;632
+426;"2024-04";US;TikTok Ads;200
+427;"2024-04";US;Apple Search Ads;383
+428;"2024-05";Global;SMM + Content;4570
+429;"2024-05";US;Facebook Ads;383
+430;"2024-05";US;Google Ads;662
+431;"2024-05";US;TikTok Ads;209
+432;"2024-05";US;Apple Search Ads;401
+433;"2024-05";UK;Facebook Ads;307
+434;"2024-05";UK;Google Ads;530
+435;"2024-05";UK;TikTok Ads;167
+436;"2024-05";UK;Apple Search Ads;321
+437;"2024-05";DE;Facebook Ads;260
+438;"2024-05";DE;Google Ads;450
+439;"2024-05";DE;TikTok Ads;142
+440;"2024-05";DE;Apple Search Ads;272
+441;"2024-06";Global;SMM + Content;5162
+442;"2024-06";US;Facebook Ads;508
+443;"2024-06";US;Google Ads;626
+444;"2024-06";US;TikTok Ads;198
+445;"2024-06";US;Apple Search Ads;379
+446;"2024-06";UK;Facebook Ads;446
+447;"2024-06";UK;Google Ads;551
+448;"2024-06";UK;TikTok Ads;174
+449;"2024-06";UK;Apple Search Ads;333
+450;"2024-06";DE;Facebook Ads;357
+451;"2024-06";DE;Google Ads;440
+452;"2024-06";DE;TikTok Ads;139
+453;"2024-06";DE;Apple Search Ads;267
+454;"2024-07";Global;SMM + Content;4884
+455;"2024-07";US;Facebook Ads;533
+456;"2024-07";US;Google Ads;657
+457;"2024-07";US;TikTok Ads;208
+458;"2024-07";US;Apple Search Ads;398
+459;"2024-07";UK;Facebook Ads;404
+460;"2024-07";UK;Google Ads;499
+461;"2024-07";UK;TikTok Ads;157
+462;"2024-07";UK;Apple Search Ads;302
+463;"2024-07";DE;Facebook Ads;302
+464;"2024-07";DE;Google Ads;373
+465;"2024-07";DE;TikTok Ads;118
+466;"2024-07";DE;Apple Search Ads;226
+467;"2024-08";Global;SMM + Content;4896
+468;"2024-08";US;Facebook Ads;555
+469;"2024-08";US;Google Ads;685
+470;"2024-08";US;TikTok Ads;216
+471;"2024-08";US;Apple Search Ads;415
+472;"2024-08";UK;Facebook Ads;478
+473;"2024-08";UK;Google Ads;590
+474;"2024-08";UK;TikTok Ads;186
+475;"2024-08";UK;Apple Search Ads;357
+476;"2024-08";DE;Facebook Ads;375
+477;"2024-08";DE;Google Ads;463
+478;"2024-08";DE;TikTok Ads;146
+479;"2024-08";DE;Apple Search Ads;280
+480;"2024-08";BR;Facebook Ads;227
+481;"2024-08";BR;Google Ads;69
+482;"2024-08";BR;TikTok Ads;113
+483;"2024-08";BR;Apple Search Ads;28
+484;"2024-08";BR;Influencer;32
+485;"2024-08";MX;Facebook Ads;178
+486;"2024-08";MX;Google Ads;54
+487;"2024-08";MX;TikTok Ads;89
+488;"2024-08";MX;Apple Search Ads;22
+489;"2024-08";MX;Influencer;25
+490;"2024-08";PL;Facebook Ads;133
+491;"2024-08";PL;Google Ads;41
+492;"2024-08";PL;TikTok Ads;68
+493;"2024-08";PL;Apple Search Ads;16
+494;"2024-09";Global;SMM + Content;5192
+495;"2024-09";US;Facebook Ads;481
+496;"2024-09";US;Google Ads;831
+497;"2024-09";US;TikTok Ads;262
+498;"2024-09";US;Apple Search Ads;503
+499;"2024-09";UK;Facebook Ads;310
+500;"2024-09";UK;Google Ads;536
+501;"2024-09";UK;TikTok Ads;169
+502;"2024-09";UK;Apple Search Ads;324
+503;"2024-09";DE;Facebook Ads;280
+504;"2024-09";DE;Google Ads;484
+505;"2024-09";DE;TikTok Ads;153
+506;"2024-09";DE;Apple Search Ads;293
+507;"2024-09";BR;Facebook Ads;213
+508;"2024-09";BR;Google Ads;91
+509;"2024-09";BR;TikTok Ads;149
+510;"2024-09";BR;Apple Search Ads;37
+511;"2024-09";MX;Facebook Ads;140
+512;"2024-09";MX;Google Ads;60
+513;"2024-09";MX;TikTok Ads;98
+514;"2024-09";MX;Apple Search Ads;25
+515;"2024-09";MX;Influencer;28
+516;"2024-09";PL;Facebook Ads;79
+517;"2024-09";PL;Google Ads;34
+518;"2024-09";PL;TikTok Ads;57
+519;"2024-09";PL;Apple Search Ads;14
+520;"2024-09";PL;Influencer;43
+521;"2024-10";Global;SMM + Content;5076
+522;"2024-10";US;Facebook Ads;395
+523;"2024-10";US;Google Ads;682
+524;"2024-10";US;TikTok Ads;215
+525;"2024-10";US;Apple Search Ads;413
+526;"2024-10";UK;Facebook Ads;303
+527;"2024-10";UK;Google Ads;523
+528;"2024-10";UK;TikTok Ads;165
+529;"2024-10";UK;Apple Search Ads;317
+530;"2024-10";DE;Facebook Ads;278
+531;"2024-10";DE;Google Ads;480
+532;"2024-10";DE;TikTok Ads;151
+533;"2024-10";DE;Apple Search Ads;290
+534;"2024-10";BR;Facebook Ads;183
+535;"2024-10";BR;Google Ads;78
+536;"2024-10";BR;TikTok Ads;128
+537;"2024-10";BR;Apple Search Ads;32
+538;"2024-10";MX;Facebook Ads;123
+539;"2024-10";MX;Google Ads;52
+540;"2024-10";MX;TikTok Ads;86
+541;"2024-10";MX;Apple Search Ads;21
+542;"2024-10";MX;Influencer;25
+543;"2024-10";PL;Facebook Ads;102
+544;"2024-10";PL;Google Ads;44
+545;"2024-10";PL;TikTok Ads;73
+546;"2024-10";PL;Apple Search Ads;17
+547;"2024-11";Global;SMM + Content;5259
+548;"2024-11";US;Facebook Ads;663
+549;"2024-11";US;Google Ads;1146
+550;"2024-11";US;TikTok Ads;362
+551;"2024-11";US;Apple Search Ads;693
+552;"2024-11";UK;Facebook Ads;490
+553;"2024-11";UK;Google Ads;846
+554;"2024-11";UK;TikTok Ads;267
+555;"2024-11";UK;Apple Search Ads;512
+556;"2024-11";DE;Facebook Ads;479
+557;"2024-11";DE;Google Ads;827
+558;"2024-11";DE;TikTok Ads;261
+559;"2024-11";DE;Apple Search Ads;500
+560;"2024-11";BR;Facebook Ads;288
+561;"2024-11";BR;Google Ads;123
+562;"2024-11";BR;TikTok Ads;202
+563;"2024-11";BR;Apple Search Ads;50
+564;"2024-11";MX;Facebook Ads;268
+565;"2024-11";MX;Google Ads;114
+566;"2024-11";MX;TikTok Ads;188
+567;"2024-11";MX;Apple Search Ads;47
+568;"2024-11";PL;Facebook Ads;134
+569;"2024-11";PL;Google Ads;57
+570;"2024-11";PL;TikTok Ads;96
+571;"2024-11";PL;Apple Search Ads;23
+572;"2024-11";PL;Influencer;73
+573;"2024-12";Global;SMM + Content;4892
+574;"2024-12";US;Facebook Ads;438
+575;"2024-12";US;Google Ads;756
+576;"2024-12";US;TikTok Ads;239
+577;"2024-12";US;Apple Search Ads;458
+578;"2024-12";UK;Facebook Ads;285
+579;"2024-12";UK;Google Ads;492
+580;"2024-12";UK;TikTok Ads;155
+581;"2024-12";UK;Apple Search Ads;298
+582;"2024-12";DE;Facebook Ads;219
+583;"2024-12";DE;Google Ads;378
+584;"2024-12";DE;TikTok Ads;119
+585;"2024-12";DE;Apple Search Ads;229
+586;"2024-12";DE;Influencer;50
+587;"2024-12";BR;Facebook Ads;175
+588;"2024-12";BR;Google Ads;74
+589;"2024-12";BR;TikTok Ads;122
+590;"2024-12";BR;Apple Search Ads;31
+591;"2024-12";MX;Facebook Ads;134
+592;"2024-12";MX;Google Ads;57
+593;"2024-12";MX;TikTok Ads;94
+594;"2024-12";MX;Apple Search Ads;24
+595;"2024-12";PL;Facebook Ads;82
+596;"2024-12";PL;Google Ads;35
+597;"2024-12";PL;TikTok Ads;58
+598;"2024-12";PL;Apple Search Ads;14
+599;"2024-12";PL;Influencer;44
+600;"2025-01";Global;SMM + Content;4890
+601;"2025-01";US;Facebook Ads;541
+602;"2025-01";US;Google Ads;934
+603;"2025-01";US;TikTok Ads;295
+604;"2025-01";US;Apple Search Ads;566
+605;"2025-01";UK;Facebook Ads;389
+606;"2025-01";UK;Google Ads;672
+607;"2025-01";UK;TikTok Ads;212
+608;"2025-01";UK;Apple Search Ads;407
+609;"2025-01";DE;Facebook Ads;318
+610;"2025-01";DE;Google Ads;550
+611;"2025-01";DE;TikTok Ads;174
+612;"2025-01";DE;Apple Search Ads;333
+613;"2025-01";BR;Facebook Ads;204
+614;"2025-01";BR;Google Ads;87
+615;"2025-01";BR;TikTok Ads;143
+616;"2025-01";BR;Apple Search Ads;36
+617;"2025-01";BR;Influencer;41
+618;"2025-01";MX;Facebook Ads;158
+619;"2025-01";MX;Google Ads;67
+620;"2025-01";MX;TikTok Ads;111
+621;"2025-01";MX;Apple Search Ads;28
+622;"2025-01";MX;Influencer;32
+623;"2025-01";PL;Facebook Ads;125
+624;"2025-01";PL;Google Ads;54
+625;"2025-01";PL;TikTok Ads;90
+626;"2025-01";PL;Apple Search Ads;21
+627;"2025-02";Global;SMM + Content;4810
+628;"2025-02";US;Facebook Ads;379
+629;"2025-02";US;Google Ads;654
+630;"2025-02";US;TikTok Ads;207
+631;"2025-02";US;Apple Search Ads;396
+632;"2025-02";UK;Facebook Ads;295
+633;"2025-02";UK;Google Ads;509
+634;"2025-02";UK;TikTok Ads;161
+635;"2025-02";UK;Apple Search Ads;308
+636;"2025-02";DE;Facebook Ads;236
+637;"2025-02";DE;Google Ads;408
+638;"2025-02";DE;TikTok Ads;129
+639;"2025-02";DE;Apple Search Ads;247
+640;"2025-02";DE;Influencer;54
+641;"2025-02";BR;Facebook Ads;176
+642;"2025-02";BR;Google Ads;75
+643;"2025-02";BR;TikTok Ads;123
+644;"2025-02";BR;Apple Search Ads;31
+645;"2025-02";MX;Facebook Ads;129
+646;"2025-02";MX;Google Ads;55
+647;"2025-02";MX;TikTok Ads;90
+648;"2025-02";MX;Apple Search Ads;23
+649;"2025-02";MX;Influencer;26
+650;"2025-02";PL;Facebook Ads;77
+651;"2025-02";PL;Google Ads;33
+652;"2025-02";PL;TikTok Ads;55
+653;"2025-02";PL;Apple Search Ads;13
+654;"2025-02";PL;Influencer;42
+655;"2025-03";Global;SMM + Content;4737
+656;"2025-03";US;Facebook Ads;355
+657;"2025-03";US;Google Ads;613
+658;"2025-03";US;TikTok Ads;194
+659;"2025-03";US;Apple Search Ads;371
+660;"2025-03";UK;Facebook Ads;316
+661;"2025-03";UK;Google Ads;546
+662;"2025-03";UK;TikTok Ads;172
+663;"2025-03";UK;Apple Search Ads;330
+664;"2025-03";UK;Influencer;72
+665;"2025-03";DE;Facebook Ads;235
+666;"2025-03";DE;Google Ads;406
+667;"2025-03";DE;TikTok Ads;128
+668;"2025-03";DE;Apple Search Ads;246
+669;"2025-03";BR;Facebook Ads;170
+670;"2025-03";BR;Google Ads;72
+671;"2025-03";BR;TikTok Ads;119
+672;"2025-03";BR;Apple Search Ads;30
+673;"2025-03";MX;Facebook Ads;157
+674;"2025-03";MX;Google Ads;67
+675;"2025-03";MX;TikTok Ads;110
+676;"2025-03";MX;Apple Search Ads;28
+677;"2025-03";PL;Facebook Ads;283
+678;"2025-03";PL;Google Ads;121
+679;"2025-03";PL;TikTok Ads;202
+680;"2025-03";PL;Apple Search Ads;48
+681;"2025-03";PL;Influencer;1500
+682;"2025-04";Global;SMM + Content;4527
+683;"2025-04";US;Facebook Ads;402
+684;"2025-04";US;Google Ads;695
+685;"2025-04";US;TikTok Ads;219
+686;"2025-04";US;Apple Search Ads;421
+687;"2025-04";US;Influencer;91
+688;"2025-04";UK;Facebook Ads;313
+689;"2025-04";UK;Google Ads;540
+690;"2025-04";UK;TikTok Ads;171
+691;"2025-04";UK;Apple Search Ads;327
+692;"2025-04";DE;Facebook Ads;281
+693;"2025-04";DE;Google Ads;486
+694;"2025-04";DE;TikTok Ads;153
+695;"2025-04";DE;Apple Search Ads;294
+696;"2025-04";BR;Facebook Ads;167
+697;"2025-04";BR;Google Ads;71
+698;"2025-04";BR;TikTok Ads;117
+699;"2025-04";BR;Apple Search Ads;29
+700;"2025-04";MX;Facebook Ads;151
+701;"2025-04";MX;Google Ads;64
+702;"2025-04";MX;TikTok Ads;106
+703;"2025-04";MX;Apple Search Ads;26
+704;"2025-04";PL;Facebook Ads;90
+705;"2025-04";PL;Google Ads;39
+706;"2025-04";PL;TikTok Ads;64
+707;"2025-04";PL;Apple Search Ads;15
+708;"2025-05";Global;SMM + Content;5256
+709;"2025-05";US;Facebook Ads;440
+710;"2025-05";US;Google Ads;760
+711;"2025-05";US;TikTok Ads;240
+712;"2025-05";US;Apple Search Ads;460
+713;"2025-05";UK;Facebook Ads;325
+714;"2025-05";UK;Google Ads;561
+715;"2025-05";UK;TikTok Ads;177
+716;"2025-05";UK;Apple Search Ads;340
+717;"2025-05";DE;Facebook Ads;240
+718;"2025-05";DE;Google Ads;415
+719;"2025-05";DE;TikTok Ads;131
+720;"2025-05";DE;Apple Search Ads;251
+721;"2025-05";DE;Influencer;55
+722;"2025-05";BR;Facebook Ads;153
+723;"2025-05";BR;Google Ads;65
+724;"2025-05";BR;TikTok Ads;107
+725;"2025-05";BR;Apple Search Ads;27
+726;"2025-05";BR;Influencer;31
+727;"2025-05";MX;Facebook Ads;136
+728;"2025-05";MX;Google Ads;58
+729;"2025-05";MX;TikTok Ads;95
+730;"2025-05";MX;Apple Search Ads;24
+731;"2025-05";MX;Influencer;27
+732;"2025-05";PL;Facebook Ads;88
+733;"2025-05";PL;Google Ads;38
+734;"2025-05";PL;TikTok Ads;63
+735;"2025-05";PL;Apple Search Ads;15
+736;"2025-05";PL;Influencer;48
+737;"2025-06";Global;SMM + Content;4607
+738;"2025-06";US;Facebook Ads;350
+739;"2025-06";US;Google Ads;604
+740;"2025-06";US;TikTok Ads;191
+741;"2025-06";US;Apple Search Ads;366
+742;"2025-06";US;Influencer;80
+743;"2025-06";UK;Facebook Ads;303
+744;"2025-06";UK;Google Ads;523
+745;"2025-06";UK;TikTok Ads;165
+746;"2025-06";UK;Apple Search Ads;316
+747;"2025-06";UK;Influencer;69
+748;"2025-06";DE;Facebook Ads;262
+749;"2025-06";DE;Google Ads;452
+750;"2025-06";DE;TikTok Ads;143
+751;"2025-06";DE;Apple Search Ads;274
+752;"2025-06";BR;Facebook Ads;144
+753;"2025-06";BR;Google Ads;61
+754;"2025-06";BR;TikTok Ads;101
+755;"2025-06";BR;Apple Search Ads;25
+756;"2025-06";BR;Influencer;29
+757;"2025-06";MX;Facebook Ads;119
+758;"2025-06";MX;Google Ads;50
+759;"2025-06";MX;TikTok Ads;83
+760;"2025-06";MX;Apple Search Ads;21
+761;"2025-06";MX;Influencer;24
+762;"2025-06";PL;Facebook Ads;101
+763;"2025-06";PL;Google Ads;43
+764;"2025-06";PL;TikTok Ads;72
+765;"2025-06";PL;Apple Search Ads;17
+766;"2025-07";Global;SMM + Content;4696
+767;"2025-07";US;Facebook Ads;318
+768;"2025-07";US;Google Ads;550
+769;"2025-07";US;TikTok Ads;174
+770;"2025-07";US;Apple Search Ads;333
+771;"2025-07";UK;Facebook Ads;272
+772;"2025-07";UK;Google Ads;470
+773;"2025-07";UK;TikTok Ads;148
+774;"2025-07";UK;Apple Search Ads;284
+775;"2025-07";DE;Facebook Ads;202
+776;"2025-07";DE;Google Ads;349
+777;"2025-07";DE;TikTok Ads;110
+778;"2025-07";DE;Apple Search Ads;211
+779;"2025-07";BR;Facebook Ads;135
+780;"2025-07";BR;Google Ads;57
+781;"2025-07";BR;TikTok Ads;95
+782;"2025-07";BR;Apple Search Ads;24
+783;"2025-07";BR;Influencer;27
+784;"2025-07";MX;Facebook Ads;106
+785;"2025-07";MX;Google Ads;45
+786;"2025-07";MX;TikTok Ads;74
+787;"2025-07";MX;Apple Search Ads;19
+788;"2025-07";MX;Influencer;21
+789;"2025-07";PL;Facebook Ads;65
+790;"2025-07";PL;Google Ads;28
+791;"2025-07";PL;TikTok Ads;47
+792;"2025-07";PL;Apple Search Ads;11
+793;"2025-07";PL;Influencer;36
+794;"2025-08";Global;SMM + Content;4945
+795;"2025-08";US;Facebook Ads;415
+796;"2025-08";US;Google Ads;716
+797;"2025-08";US;TikTok Ads;226
+798;"2025-08";US;Apple Search Ads;434
+799;"2025-08";UK;Facebook Ads;293
+800;"2025-08";UK;Google Ads;507
+801;"2025-08";UK;TikTok Ads;160
+802;"2025-08";UK;Apple Search Ads;307
+803;"2025-08";UK;Influencer;67
+804;"2025-08";DE;Facebook Ads;255
+805;"2025-08";DE;Google Ads;440
+806;"2025-08";DE;TikTok Ads;139
+807;"2025-08";DE;Apple Search Ads;266
+808;"2025-08";BR;Facebook Ads;169
+809;"2025-08";BR;Google Ads;72
+810;"2025-08";BR;TikTok Ads;118
+811;"2025-08";BR;Apple Search Ads;30
+812;"2025-08";MX;Facebook Ads;159
+813;"2025-08";MX;Google Ads;68
+814;"2025-08";MX;TikTok Ads;111
+815;"2025-08";MX;Apple Search Ads;28
+816;"2025-08";PL;Facebook Ads;106
+817;"2025-08";PL;Google Ads;46
+818;"2025-08";PL;TikTok Ads;76
+819;"2025-08";PL;Apple Search Ads;18

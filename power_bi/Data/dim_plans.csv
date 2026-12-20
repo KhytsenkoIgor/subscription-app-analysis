@@ -1,0 +1,6 @@
+"plan_id";"plan_name";"duration_days";"list_price_usd"
+P01;Weekly Trial;7;6.99
+P02;Monthly;30;14.99
+P03;Quarterly;90;29.99
+P04;Annual;365;59.99
+P05;Lifetime;;149.99
