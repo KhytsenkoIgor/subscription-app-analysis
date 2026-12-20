@@ -12,6 +12,10 @@
 
 -  [📗 Google Sheets - Advanced](https://drive.google.com/drive/folders/1aLCTCrRb9XAkmfczFmPcIdjsFLTJ4SMH?usp=sharing)
 
+-   [📊 Power BI - Dashboard (.pbix)](./power_bi/subscription_app_dashboard.pbix)
+     
+-   [📂 Power BI - Dataset (.csv)](./power_bi/Data/)
+
 ---
 
 ## Опис проєкту
