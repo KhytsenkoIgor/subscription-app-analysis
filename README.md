@@ -16,6 +16,8 @@
      
 -   [📂 Power BI - Dataset (.csv)](./power_bi/Data/)
 
+-   [📄 Аналітична презентація (PDF)](./presentation/subscription_app_analysis.pdf)
+
 ---
 
 ## Опис проєкту
